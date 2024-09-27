@@ -18,7 +18,7 @@ Follow these steps to install a Minecraft modpack using the Modrinth Launcher.
 7. **All Done**
 - Once Minecraft has launched, you can start playing with the mods included in your selected modpack!
 
-## Troubleshooting Tips
+### Troubleshooting Tips
 
 - **Modpack Not Launching**: Ensure you have the correct version of Java installed.
 - **Performance Issues**: Adjust the game settings or allocate more RAM in the launcher settings.
