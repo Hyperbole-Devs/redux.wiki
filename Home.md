@@ -1,1 +1,1 @@
-Welcome to the redux wiki!
+Welcome to the Redux wiki!
