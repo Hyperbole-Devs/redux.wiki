@@ -1,5 +1,3 @@
-# Installing a Minecraft Modpack on Modrinth Launcher
-
 Follow these steps to install a Minecraft modpack using the Modrinth Launcher.
 
 1. **Open Launcher**
