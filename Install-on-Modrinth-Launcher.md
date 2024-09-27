@@ -1,4 +1,4 @@
-Follow these steps to install a Minecraft the Redux modpack using the Modrinth Launcher.
+Follow these steps to install the Redux modpack using the Modrinth Launcher.
 
 1. **Open Launcher**
    - Double click the icon on your desktop.
